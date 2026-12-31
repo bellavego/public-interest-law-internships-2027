@@ -2,7 +2,7 @@
 
 Summer 2027 internships and law clerk roles for law students at legal aid offices, public defenders, civil rights groups, attorney general and district attorney offices and other public employers. Many are unpaid or pay a stipend; the pay column says so when the employer does. A few take undergraduates.
 
-**87 jobs on this list are free to open. No account needed.** Click a title, then Apply on its page takes you to the original posting. It asks for your email the first time.
+**87 jobs on this list are free to read in full.** Click a title, then Apply on its page takes you to the original posting. Apply needs a free account: one click with Google, no card.
 
 **Every job here is free today.** When a new one is posted, members see its employer and link 3 days before it is free here: [see the matching page on BellAveGo](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.top-new). Membership is free: sign in with Google, no card.
 
