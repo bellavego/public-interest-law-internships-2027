@@ -147,8 +147,8 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Summer 2027 Legal Internships in New York City](../../../summer-2027-legal-internships-nyc)
 - [Summer 2027 Legal Internships in Washington, DC](../../../summer-2027-legal-internships-dc)
 - [2L Summer Associate Programs, Summer 2028](../../../2l-summer-associate-2028)
+- [Finance and Law Internship Deadlines 2027](../../../finance-law-internship-deadlines-2027)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
-- [Florida Legal Jobs](../../../florida-legal-jobs)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
