@@ -2,7 +2,7 @@
 
 Summer 2027 internships and law clerk roles for law students at legal aid offices, public defenders, civil rights groups, attorney general and district attorney offices and other public employers.
 
-**87 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.top-search).
+**87 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -23,17 +23,11 @@ Summer 2027 internships and law clerk roles for law students at legal aid office
 - [2027 Summer Law Clerk, Correctional Law Section](https://www.bellavego.com/jobs/california-attorney-general-2027-summer-law-clerk-correctional-law-section-7fc5e62?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.top-free) · California Attorney General · San Francisco, CA · unpaid · posted Dec 26
 - [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.top-free) · San Diego City Attorney · San Diego, CA · unpaid · posted Dec 26
 
-**Closest lists:** [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer 2027 Legal Internships in Washington, DC](https://github.com/bellavego/summer-2027-legal-internships-dc)
-
-Many are unpaid or pay a stipend; the pay column says so when the employer does. A few take undergraduates.
-
-**87 open postings from 46 employers on our board**.
-
-**Employers with the most open roles:** ACLU (13), Colorado Legal Services (11), Public Counsel (7), Brennan Center for Justice (5), Children's Law Center (New York) (3), Southern Poverty Law Center (3). 36 postings state pay and 40 state a closing date.
+**Closest lists:** [Public Defender, Prosecutor and Government Attorney Jobs](https://github.com/bellavego/public-defender-government-law-jobs) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer 2027 Legal Internships in Washington, DC](https://github.com/bellavego/summer-2027-legal-internships-dc)
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/public-interest-law-internships-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+Many are unpaid or pay a stipend; the pay column says so when the employer does. A few take undergraduates.
 
 ## More closing dates
 
@@ -142,9 +136,17 @@ Dates are the ones employers state in their own postings; most state none. Later
 | [Public Counsel](https://www.bellavego.com/firms/public-counsel/2027-summer?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.firm) | [2027 Summer Intern - Consumer Rights & Economic Justice Project](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-consumer-rights-economic-justice-project-244e8c6?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.role) | Los Angeles, CA | Summer 2027 |  | Aug 31 | [Apply](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-consumer-rights-economic-justice-project-244e8c6?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.apply) |
 | Community Legal Services | [Summer 2027 Law Student Internship](https://www.bellavego.com/jobs/community-legal-services-summer-2027-law-student-internship-a2a224b?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.role) | Philadelphia, PA | Summer 2027 |  | Aug 20 | [Apply](https://www.bellavego.com/jobs/community-legal-services-summer-2027-law-student-internship-a2a224b?utm_source=github&utm_medium=list&utm_campaign=public-interest-law-internships-2027&utm_content=public-interest-law-internships-2027.apply) |
 
+## This list in numbers
+
+**87 open postings from 46 employers on our board**.
+
+**Employers with the most open roles:** ACLU (13), Colorado Legal Services (11), Public Counsel (7), Brennan Center for Justice (5), Children's Law Center (New York) (3), Southern Poverty Law Center (3). 36 postings state pay and 40 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/public-interest-law-internships-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
